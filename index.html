@@ -2,12 +2,12 @@
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SmileLab — стоматология для всей семьи</title>
+<title>«Подмосковье» — центр стоматологии в Ярославле</title>
 <style>
-@font-face{font-family:M;src:url(m0.ttf)}
-@font-face{font-family:M;src:url(m2.ttf);font-weight:600 900}
+@font-face{font-family:M;src:url(mont0.ttf)}
+@font-face{font-family:M;src:url(mont1.ttf);font-weight:600 900}
 *{box-sizing:border-box}
-:root{--lime:#e6ff55;--sky:#5da2df;--ink:#102b4a;--pad:5vw}
+:root{--accent:#e5ebf1;--sky:#29b6c7;--ink:#504f53;--pad:5vw}
 body,h1,h2,p{margin:0}
 body{font:400 16px M,Arial,sans-serif;color:var(--ink)}
 a,button{cursor:pointer;text-decoration:none;color:inherit}
@@ -19,33 +19,33 @@ svg{display:block}
 header,nav,.logo,.pill,footer,.controls{display:flex;align-items:center}
 header,footer{justify-content:space-between;padding:3.5svh var(--pad);position:relative;z-index:4}
 .logo{font-size:clamp(23px,2.1vw,40px);letter-spacing:-.065em;font-weight:600;gap:.2em}
-.logo svg{width:1.12em;color:var(--lime)}
+.logo svg{width:1.12em;color:var(--accent)}
 nav{gap:3vw;font-size:clamp(14px,1.13vw,22px);font-weight:600}
-nav a:hover{color:var(--lime)}
+nav a:hover{color:var(--accent)}
 .pill{border-radius:3em;padding:8px 9px 8px 22px;background:white;color:var(--ink);gap:18px;font-size:clamp(15px,1.1vw,20px);font-weight:600;transition:.25s}
-.pill i,.controls button{display:grid;place-items:center;background:var(--lime);border-radius:50%;width:2.1em;height:2.1em}
-.pill:hover{background:var(--lime)}
+.pill i,.controls button{display:grid;place-items:center;background:var(--accent);border-radius:50%;width:2.1em;height:2.1em}
+.pill:hover{background:var(--accent)}
 .pill svg{width:1.2em}
-.art{position:absolute;bottom:0;right:0;width:min(98vw,143svh);height:min(61.3vw,89.5svh);transform-origin:56% 48%;mask-image:linear-gradient(transparent,#000 3%);z-index:-2}
+.art{position:absolute;bottom:0;right:0;width:min(98vw,143svh);height:min(61.3vw,89.5svh);transform-origin:56% 48%;mask-image:linear-gradient(transparent,#000 2%);z-index:-2}
 .art img,.art canvas{position:absolute;width:100%;height:100%}
 .art img{mask-image:linear-gradient(90deg,transparent 0%,black 38%)}
 .patient{position:absolute;right:1%;bottom:-2%;width:min(55vw,82svh);z-index:-1;opacity:0}
 .copy{position:absolute;top:19svh;left:var(--pad);width:45vw}
-h1,h2{font-size:min(7.6vw,11.4svh);letter-spacing:-.052em;line-height:.99;font-weight:400;margin-left:-.055em}
-.rays{width:.65em;display:inline-block;vertical-align:top;margin:.03em 0 0 .18em;color:var(--lime)}
+h1,h2{font-size:min(7.6vw,11.4svh);letter-spacing:-.044em;line-height:.99;font-weight:400;margin-left:-.036em}
+.rays{width:.65em;display:inline-block;vertical-align:top;margin:.03em 0 0 .18em;color:var(--accent)}
 .copy p{font-size:clamp(16px,min(1.45vw,2.32svh),26px);line-height:1.35;margin-top:3svh;letter-spacing:-.01em;max-width:min(23em,39vw);text-wrap:balance}
 .mini{position:absolute;left:var(--pad);bottom:0;width:min(26vw,40svh);height:27svh}
 .mini img{position:absolute;left:15%;width:29svh;bottom:-2.5svh}
-.badge{position:absolute;background:white;color:#367bbd;width:14svh;height:14svh;border-radius:28% 28% 44% 44%;text-align:center;padding-top:1.4svh;font-size:1.55svh;line-height:1.15;transform:rotate(-7deg)}
+.badge{position:absolute;background:white;color:var(--ink);width:14svh;height:14svh;border-radius:28% 28% 44% 44%;text-align:center;padding-top:1.4svh;font-size:1.55svh;line-height:1.15;transform:rotate(-7deg)}
 .badge b{font-size:3.5svh;letter-spacing:-.07em;display:block;margin-bottom:.35svh}
-.round{position:absolute;left:44%;bottom:5svh;width:min(13vw,19svh);border-radius:50%;background:var(--lime);color:#112837;transition:scale .3s}
+.round{position:absolute;left:44%;bottom:5svh;width:min(13vw,19svh);border-radius:50%;background:var(--accent);color:var(--ink);transition:scale .3s}
 .round:hover{scale:1.07}
 .round>svg:first-child{width:100%;animation:spin 26s linear infinite}
 .round>svg+svg{position:absolute;inset:31%;width:38%}
 @keyframes spin{to{transform:rotate(360deg)}}
 .scene{top:31%;opacity:0;visibility:hidden}
 .scene h2{font-size:min(6.6vw,10svh)}
-.scene .pill{margin-top:4vh;background:var(--lime);padding:16px 26px}
+.scene .pill{margin-top:4vh;background:var(--accent);padding:16px 26px}
 .controls{position:absolute;bottom:5svh;left:var(--pad);gap:12px;opacity:0;visibility:hidden}
 .controls button{background:#fff;color:var(--ink);width:44px;height:44px}
 .controls svg{width:20px;transform:rotate(45deg)}
@@ -53,13 +53,13 @@ h1,h2{font-size:min(7.6vw,11.4svh);letter-spacing:-.052em;line-height:.99;font-w
 section{padding:9vw var(--pad)}
 section h2,dialog h2{font-size:clamp(42px,5.5vw,94px);margin-bottom:.65em}
 details{border-top:1px solid #cedbe6;padding:1.7em 0}
-summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-size:clamp(23px,2.4vw,50px);letter-spacing:-.055em}
+summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-size:clamp(23px,2.4vw,50px);letter-spacing:-.036em}
 summary::-webkit-details-marker{display:none}
-summary:after{content:'+';display:grid;place-items:center;border-radius:50%;background:#edf6ff;width:1.6em;height:1.6em;line-height:1}
-details[open] summary:after{content:'−';background:var(--lime)}
+summary:after{content:'+';display:grid;place-items:center;border-radius:50%;background:var(--accent);width:1.6em;height:1.6em;line-height:1}
+details[open] summary:after{content:'−';background:var(--accent)}
 details p{max-width:550px;margin:1em 0;line-height:1.6}
-details button{text-decoration:underline;text-underline-offset:5px;color:#2568ae}
-#visit{background:#eaf5ff;display:grid;grid-template-columns:1fr 1fr;gap:6vw}
+details a{text-decoration:underline;text-underline-offset:5px;color:var(--ink)}
+#contacts{background:var(--accent);display:grid;grid-template-columns:1fr 1fr;gap:6vw}
 ol{margin:0;padding-left:2em}
 li{padding:0 0 1.4em .5em;font-size:clamp(17px,1.45vw,26px);line-height:1.45}
 footer{background:var(--sky);color:white;padding-block:45px}
@@ -68,15 +68,13 @@ dialog::backdrop{background:#102b4a77;backdrop-filter:blur(6px)}
 dialog h2{font-size:38px}
 .close{position:absolute;right:20px;top:12px;font-size:29px}
 label{display:block;margin:18px 0}
-select,input{display:block;background:#eef6ff;color:inherit;width:100%;padding:14px;margin-top:6px;border-radius:14px}
-dialog .pill{background:var(--lime);padding:16px 24px}
 dialog p{font-size:14px;line-height:1.5;color:#49657e;margin-bottom:18px}
 #menu{display:none}
 @media(max-aspect-ratio:6/5){
 .art{width:116vw;height:72.55vw;right:0}
 .copy{top:16%;width:66vw}
 h1{font-size:9vw}
-.copy p{max-width:42vw;font-size:2.1vw}
+.copy p{max-width:40vw;font-size:2.1vw}
 .mini{height:22vw}
 .mini img{width:24vw;bottom:-3vw}
 .badge{font-size:1.25vw;width:12vw;height:12vw}
@@ -92,7 +90,7 @@ header{padding-block:2.6svh}
 header .pill{margin-left:auto;font-size:13px;padding:6px 6px 6px 15px;gap:8px}
 nav{display:none;position:absolute;top:95%;right:5vw;background:white;color:var(--ink);padding:24px;border-radius:24px;gap:22px;box-shadow:0 12px 48px #102b4a24}
 nav.open{display:flex;flex-direction:column}
-nav a:hover{color:#3079ba}
+nav a:hover{text-decoration:underline}
 .copy{top:14%;width:89vw}
 h1,.scene h2{font-size:min(14.8vw,7.7svh)}
 .copy p{font-size:clamp(15px,1.95svh,21px);max-width:83vw;margin-top:2.4svh}
@@ -101,7 +99,7 @@ h1,.scene h2{font-size:min(14.8vw,7.7svh)}
 .round{width:min(30vw,15svh);bottom:7svh;left:5vw}
 .patient{width:min(96vw,53svh)}
 .controls{bottom:4svh}
-#visit{grid-template-columns:1fr}
+#contacts{grid-template-columns:1fr}
 section{padding-block:72px}
 footer .pill{font-size:13px;gap:6px;padding-left:12px}
 }
@@ -115,16 +113,51 @@ header{padding-block:2vh}
 .scene .pill{padding:10px 20px}
 }
 @media(prefers-reduced-motion:reduce){.round>svg:first-child{animation:none}*{transition:none!important}}
+
+.logo img{display:block;width:clamp(200px,21vw,365px);filter:brightness(0) invert(1)}
+.art img{filter:hue-rotate(-27deg) saturate(1.28);mask-image:linear-gradient(90deg,transparent 30%,black 41%),linear-gradient(transparent,black 2%);mask-composite:intersect}
+.round,.scene .pill{background:white}
+.round{fill:var(--ink)}
+.pill i{background:var(--sky);color:white}
+.badge{padding-top:2.5svh}
+.copy h1{font-size:min(7.05vw,11svh)}
+.copy h2{font-size:min(5.7vw,9svh)}
+.copy p{font-weight:600;font-size:clamp(15px,min(1.32vw,2.15svh),26px);max-width:38vw}
+details a{display:inline-block;margin-right:24px;margin-top:10px}
+#contacts{grid-template-columns:1fr 1fr;gap:4vw}
+#contacts p,dialog p{line-height:1.6;margin:0 0 1.25em;color:var(--ink)}
+#contacts .pill,dialog .pill{display:inline-flex;margin:0 8px 12px 0;padding:15px 20px;background:white}
+#contacts .pill:hover,dialog .pill{background:var(--ink);color:white}
+#contacts .phone{font-size:clamp(24px,2.6vw,52px);letter-spacing:-.036em;font-weight:600;display:block;margin-bottom:12px}
+#contacts h3{font-size:clamp(24px,2.6vw,52px);margin:0 0 18px;letter-spacing:-.035em}
+#contacts p a,dialog p a,aside a{text-decoration:underline;text-underline-offset:4px}
+aside{padding:32px var(--pad);font-size:14px;line-height:1.8}
+aside a{margin-right:24px;display:inline-block}
+aside p{margin-top:14px}
+dialog .pill:hover{background:var(--accent);color:var(--ink)}
+dialog h2{font-size:32px;letter-spacing:-.035em}
+dialog{padding:42px 26px 24px}
+@media(max-aspect-ratio:6/5){.copy h1{font-size:8vw}.copy p{font-size:1.8vw}.badge{padding-top:1.8vw}}
+@media(max-width:1000px){nav{gap:1.7vw;font-size:13px}.logo img{width:21vw}}
+@media(max-width:760px) and (orientation:portrait),(max-width:900px) and (max-aspect-ratio:4/5){
+.logo img{width:40vw}.copy h1,.copy h2{font-size:min(13.7vw,7.35svh)}
+.copy p{font-size:clamp(14px,1.9svh,20px);max-width:88vw}
+.scene p{max-width:86vw}
+nav{font-size:16px;gap:22px}
+#contacts{grid-template-columns:1fr}
+}
+@media(max-width:760px) and (orientation:landscape){nav{font-size:11px;gap:1vw}.copy p{font-size:2.9vh}.pill{gap:6px}}
+@media(max-width:365px){header .pill{padding-left:9px;font-size:11px}#menu{margin-left:8px}.copy p{font-size:13px}}
 </style>
 <svg style="display:none"><defs>
 <symbol id="arrow" viewBox="0 0 32 32"><path d="M5 27 26 6M6 6h20v20" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
-<symbol id="mark" viewBox="0 0 36 40"><path d="M18 5C6 0 1 6 4 18s4 18 8 18c3 0 2-13 6-13s3 13 6 13c4 0 5-6 8-18S30 0 18 5Z" fill="none" stroke="currentColor" stroke-width="3"/></symbol>
+
 </defs></svg>
 <main>
 <div id="story"><div class="stage">
 <header>
-<a class="logo" href="#story"><svg viewBox="0 0 36 40"><use href="#mark"/></svg>SmileLab</a>
-<nav><a href="#story">О клинике</a><a href="#services">Услуги</a><a href="#visit">Первый визит</a></nav>
+<a class="logo" href="#story"><img src="logo.png" alt="Подмосковье — центр стоматологии"></a>
+<nav><a href="#services">Услуги</a><a href="https://www.mc-podmoskovie.ru/doctors/">Врачи ↗</a><a href="https://www.mc-podmoskovie.ru/patients/prices/">Цены ↗</a><a href="#contacts">Контакты</a></nav>
 <button class="pill" data-book>Записаться<i><svg viewBox="0 0 32 32"><use href="#arrow"/></svg></i></button>
 <button id="menu" aria-label="Меню" aria-expanded="false">☰</button>
 </header>
@@ -132,32 +165,48 @@ header{padding-block:2vh}
 <img class="patient" src="smile.png" alt="">
 <div class="copy intro">
 <h1>Вернём вам<br>радость<br>улыбки<svg class="rays" viewBox="0 0 65 65"><path d="M10 28 15 5M26 37 51 15M34 53 60 50" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></h1>
-<p>Семейная стоматология SmileLab. Лечим, восстанавливаем и бережём ваши зубы.</p>
+<p>Центр стоматологии «Подмосковье»<br>для взрослых и детей в Ярославле.</p>
 </div>
-<div class="mini"><div class="badge"><b>7 дней</b>в неделю<br>с 9 до 21</div><img src="smile.png" alt=""></div>
+<div class="mini"><div class="badge"><b>7 дней</b>в неделю</div><img src="smile.png" alt=""></div>
 <button class="round" data-book aria-label="Записаться на консультацию">
-<svg viewBox="0 0 150 150"><defs><path id="ring" d="M75 75m-56 0a56 56 0 1 1 112 0a56 56 0 1 1 -112 0"/></defs><text font-size="11.9" font-weight="600" letter-spacing=".8"><textPath href="#ring" textLength="350">ЗАПИСАТЬСЯ НА КОНСУЛЬТАЦИЮ • SMILELAB • </textPath></text></svg>
+<svg viewBox="0 0 150 150"><defs><path id="ring" d="M75 75m-56 0a56 56 0 1 1 112 0a56 56 0 1 1 -112 0"/></defs><text font-size="13" font-weight="600" letter-spacing=".8"><textPath href="#ring" textLength="350">ЗАПИСЬ НА ПРИЁМ • ПОДМОСКОВЬЕ • </textPath></text></svg>
 <svg viewBox="0 0 32 32"><use href="#arrow"/></svg></button>
-<div class="copy scene"><h2>Внимание<br>к деталям</h2><p>На приёме покажем снимки, обсудим варианты лечения и вместе составим план.</p><a href="#visit" class="pill" style="width:fit-content">Как проходит приём</a></div>
-<div class="copy scene"><h2>Улыбайтесь<br>свободно</h2><p>Начните с консультации. Расскажите, что вас беспокоит и что хочется изменить.</p><button class="pill" data-book>Выбрать услугу ↗</button></div>
+<div class="copy scene"><h2>Внимание<br>к деталям</h2><p>В центре есть компьютерный томограф, дентальные микроскопы и своя зуботехническая лаборатория.</p><a href="https://www.mc-podmoskovie.ru/about/" class="pill" style="width:fit-content">О центре ↗</a></div>
+<div class="copy scene"><h2>Улыбайтесь<br>свободно</h2><p>Начните с консультации. Расскажите, что вас беспокоит и что хочется изменить.</p><button class="pill" data-book>Записаться на приём ↗</button></div>
 <div class="controls"><button aria-label="Назад"><svg viewBox="0 0 32 32"><use href="#arrow"/></svg></button><button aria-label="Далее"><svg viewBox="0 0 32 32"><use href="#arrow"/></svg></button></div>
 </div></div>
-<section id="services"><h2>Услуги клиники</h2>
-<details><summary>Гигиена и профилактика</summary><p>Осмотр, профессиональная чистка и подбор средств для домашнего ухода.</p></details>
-<details><summary>Лечение зубов</summary><p>Лечение кариеса и корневых каналов, восстановление формы зубов после сколов.</p></details>
-<details><summary>Имплантация и протезирование</summary><p>Подбор коронок и планирование восстановления одного или нескольких зубов.</p></details>
-<details><summary>Детская стоматология</summary><p>Знакомство с врачом и кабинетом, профилактические осмотры и лечение молочных зубов.</p></details>
+<section id="services"><h2>Услуги центра</h2>
+<details><summary>Диагностика</summary><p>Компьютерная томография, панорамные и прицельные снимки.</p><a href="https://www.mc-podmoskovie.ru/services/diagnostics/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Лечение зубов</summary><p>Лечение кариеса и пульпита, восстановление зубов после травм.</p><a href="https://www.mc-podmoskovie.ru/services/therapeutic/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Гигиена и профилактика</summary><p>Профессиональная чистка зубов и подбор средств для домашнего ухода.</p><a href="https://www.mc-podmoskovie.ru/services/gigiena-i-profilaktika/professionalnaya-gigiena-polosti-rta/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Лечение дёсен</summary><p>Консультации пародонтолога и лечение заболеваний тканей вокруг зубов.</p><a href="https://www.mc-podmoskovie.ru/services/parodont/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Имплантация</summary><p>Установка имплантатов и восстановление зубного ряда по протоколам All-on-4 и All-on-6.</p><a href="https://www.mc-podmoskovie.ru/services/implant/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Протезирование</summary><p>Коронки, виниры и съёмные протезы. В центре работает собственная зуботехническая лаборатория.</p><a href="https://www.mc-podmoskovie.ru/services/orthopaedy/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Исправление прикуса</summary><p>Ортодонтическая помощь детям и взрослым, в том числе лечение на брекетах.</p><a href="https://www.mc-podmoskovie.ru/services/ortodont/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Хирургия</summary><p>Удаление зубов, зубосохраняющие операции и пластика тканей полости рта.</p><a href="https://www.mc-podmoskovie.ru/services/surgery/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Детская стоматология</summary><p>Знакомство с врачом, профилактика и лечение зубов у детей.</p><a href="https://www.mc-podmoskovie.ru/services/childrens-dentistry/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+<details><summary>Седация</summary><p>Условия проведения лечения и подготовку к приёму можно обсудить с анестезиологом.</p><a href="https://www.mc-podmoskovie.ru/services/sedatsiya/">Подробнее ↗</a><button data-book>Записаться ↗</button></details>
+
 </section>
-<section id="visit"><h2>Первый визит</h2><div><ol><li>Обсудим ваши пожелания и прошлый опыт лечения.</li><li>Осмотрим зубы и дёсны. Объясним, нужны ли дополнительные снимки и зачем.</li><li>Согласуем этапы, сроки и стоимость лечения до начала процедур.</li></ol><button class="pill" data-book>Записаться на приём<i>↗</i></button></div></section>
-</main>
-<footer><a class="logo" href="#story"><svg viewBox="0 0 36 40"><use href="#mark"/></svg>SmileLab</a><a href="#story" class="pill">Наверх<i>↑</i></a></footer>
-<dialog><button class="close" aria-label="Закрыть">×</button><h2>Запись на приём</h2>
-<p>Демонстрационная форма. Данные не отправляются, время не бронируется.</p>
-<form><label>Услуга<select><option>Консультация</option></select></label>
-<label>Имя<input required autocomplete="given-name" pattern=".*\S.*"></label>
-<label>Телефон<input type="tel" required autocomplete="tel" pattern="(?:[^0-9]*[0-9]){10,15}[^0-9]*" placeholder="+7 900 000 00 00" title="Введите от 10 до 15 цифр"></label>
-<button class="pill">Проверить заявку ↗</button></form><p hidden id="result"></p></dialog>
+<section id="contacts">
+<div><h2>Контакты</h2>
+<a class="phone" href="tel:+74852744545">+7 (4852) 74-45-45</a>
+<p><a href="mailto:mail@mc-podmoskovie.ru">mail@mc-podmoskovie.ru</a></p>
+<a class="pill" href="tel:+74852744545">Позвонить ↗</a><a class="pill" href="https://max.ru/u/f9LHodD0cOKWs2_SFO6ywnXv-ccw5N1sqSATNJx3VPJP7K-DedwyqJKg804">Написать в MAX ↗</a></div>
+<div><h3>Ярославль, Некрасова, 41</h3>
+<p>Вход с ул. Победы, 37Б. Ориентир — большая стеклянная дверь рядом с ювелирным магазином.</p>
+<p><a href="https://www.mc-podmoskovie.ru/contacts/">Схема проезда и парковка ↗</a></p>
+<p>Пн–сб &nbsp; 08:00–20:30<br>Вс &nbsp; 09:00–17:00</p>
+<p>В праздничные дни уточните расписание по телефону.</p></div>
+</section></main>
+<aside><a href="https://www.mc-podmoskovie.ru/">Сайт центра ↗</a><a href="https://www.mc-podmoskovie.ru/patients/prices/">Цены ↗</a><a href="https://www.mc-podmoskovie.ru/otzyvy/">Отзывы ↗</a><a href="https://www.mc-podmoskovie.ru/patients/pravovaya-informatsiya/">Правовая информация ↗</a><a href="https://www.mc-podmoskovie.ru/policy/">Конфиденциальность ↗</a><a href="https://vk.com/mc_podmoskovie">ВКонтакте ↗</a>
+<p>Имеются противопоказания. Необходима консультация специалиста.</p></aside>
+<footer><a class="logo" href="#story"><img src="logo.png" alt="Подмосковье — центр стоматологии"></a><a href="#story" class="pill">Наверх<i>↑</i></a></footer>
+<dialog aria-labelledby="booking"><button class="close" aria-label="Закрыть">×</button><h2 id="booking">Запись на приём</h2>
+<p id="topic"></p>
+<p>Позвоните администратору или напишите в чат центра, чтобы выбрать врача и время.</p>
+<p><a href="tel:+74852744545">+7 (4852) 74-45-45</a><br>Пн–сб 08:00–20:30 · Вс 09:00–17:00</p>
+<a class="pill" href="tel:+74852744545">Позвонить ↗</a><a class="pill" href="https://max.ru/u/f9LHodD0cOKWs2_SFO6ywnXv-ccw5N1sqSATNJx3VPJP7K-DedwyqJKg804">Написать в MAX ↗</a></dialog>
 <script src="app.js"></script>
 </html>
-
 

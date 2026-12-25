@@ -61,27 +61,12 @@ function toggle(open){
 menu.onclick=()=>toggle(!nav.classList.contains('open'))
 document.addEventListener('click',e=>{if(e.target!==menu)toggle(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggle(false)})
-const dialog=$('dialog'), form=$('form'), select=$('select'), result=$('#result')
-function book(index){
- form.hidden=false
- result.hidden=true
- select.selectedIndex=index
+
+const dialog=$('dialog')
+all('[data-book]').forEach(btn=>btn.onclick=()=>{
+ const topic=btn.closest('details')?.querySelector('summary').textContent
+ $('#topic').textContent=topic||''
+ $('#topic').hidden=!topic
  dialog.showModal()
-}
-all('details').forEach((item,i)=>{
- select.add(new Option(item.querySelector('summary').textContent))
- const btn=document.createElement('button')
- btn.textContent='Записаться ↗'
- btn.onclick=()=>book(i+1)
- item.append(btn)
 })
-all('[data-book]').forEach(btn=>btn.onclick=()=>book(0))
 $('.close').onclick=()=>dialog.close()
-dialog.onclose=()=>form.reset()
-form.onsubmit=e=>{
- e.preventDefault()
- form.hidden=true
- result.hidden=false
- result.textContent='«'+select.value+'» — форма заполнена. Это демонстрация, запись не создана.'
- $('.close').focus()
-}
